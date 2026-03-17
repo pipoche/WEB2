@@ -1,19 +1,20 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import 'bootstrap/dist/css/bootstrap.min.css';
 
 const Menu = () => {
     return (
-        <nav>
-            <ul>
-                <li>
-                    <Link to='/'>Home</Link>
+        <div className="container mt-3">
+            <ul className="nav nav-pills">
+                <li className="nav-item">
+                    <Link className="nav-link" to="/">Home</Link>
                 </li>
-                <li>
-                    <Link to='/about'>About Us</Link>
+                <li className="nav-item">
+                    <Link className="nav-link" to="/about">About Us</Link>
                 </li>
-                
             </ul>
-        </nav>
+            <hr />
+        </div>
     );
 }
 
